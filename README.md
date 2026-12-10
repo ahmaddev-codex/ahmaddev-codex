@@ -326,8 +326,8 @@ My engineering focuses on solving complex distributed and client-side systems ch
 #### 📦 Dropbox
 <!-- DROPBOX-BLOG:START -->
 
+- **[How Nova helps Dropbox connect AI token spend to measurable engineering ROI](https://dropbox.tech/machine-learning/nova-helps-dropbox-connect-ai-token-spend-to-measurable-engineering-roi)** · Dec 9, 2026
 - **[How two engineer side projects became the agent taking action inside Dropbox](https://dropbox.tech/machine-learning/how-two-engineer-side-projects-became-the-agent-taking-action-inside-dropbox)** · Nov 5, 2026
-- **[How AI-assisted development helped us build the new Dropbox experience](https://dropbox.tech/machine-learning/how-aiassisted-development-helped-us-build-the-new-dropbox-experience)** · Nov 5, 2026
 
 <!-- DROPBOX-BLOG:END -->
 
